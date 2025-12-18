@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+
+# Project Specific
+reports/
+AWSCLIV2.pkg
+*.csv
+.DS_Store
